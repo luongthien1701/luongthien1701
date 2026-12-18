@@ -9,10 +9,17 @@ I build production-oriented backend systems, real-time messaging services, and a
 
 ## 💼 Practical Experience
 
-- **Med2** — *Software Engineer (Healthcare System)*
-  - Developed and maintained the **Medical Incident Management subsystem**, supporting incident reporting, tracking, and workflow handling for healthcare operations.
-- **OneCDC** — *Software Engineer (Training & Payment System)*
-  - Built a **Training & Course Management module integrated with Payment processing**, handling course enrollment, learner workflows, and online payment transactions.
+### Healthcare Incident Management System — *Software Engineer*
+- **Stakeholder Collaboration & Solution Design:** Worked directly with partners to analyze operational needs, propose practical improvements, and shape feature development directions.
+- **Production Reliability & Data Security:** Handled live production errors and enforced data privacy and information security for sensitive medical incident records.
+- **Stakeholder Notification Flows:** Built notification mechanisms to keep relevant medical staff and coordinators informed throughout incident reporting and resolution.
+- **Query Optimization & Visual Analytics:** Optimized database queries for faster reporting and delivered visual data evaluations to track and assess incident trends.
+
+### Enterprise Training, Enrollment & E-Invoice Platform — *Software Engineer*
+- **Training & Dual Registration Control:** Developed modules to manage classes and control registrations for both individual learners and corporate (B2B) training contracts.
+- **Multi-Channel Payment Workflow:** Implemented multi-step payment processing across **Cash**, **Bank Transfer**, and **MoMo**, handling transaction states from checkout to confirmation.
+- **Tax Declaration & MobiFone E-Invoice Integration:** Deployed real-world tax reporting and integrated with **MobiFone E-Invoice** to automate compliant electronic invoice issuance upon payment.
+- **End-to-End Billing Lifecycle:** Connected enrollment eligibility, payment verification, and e-invoice generation into a cohesive operational flow for accurate reconciliation.
 
 ---
 
@@ -31,7 +38,7 @@ I build production-oriented backend systems, real-time messaging services, and a
 - **Backend & Systems:** Java 17, Spring Boot 3.5, REST APIs, WebSocket (RFC 6455), Node.js, C#, C++
 - **AI / ML & Security:** Python, scikit-learn, XGBoost, Random Forest, TF-IDF, HTTP Attack Detection Proxy
 - **Databases & Messaging:** MySQL, SQL Server (T-SQL), Firebase Firestore, Firebase Cloud Messaging (FCM)
-- **Mobile & Tools:** Flutter (Dart), Git, Maven, Google Colab, Payment Integration
+- **Payments, Compliance & Tools:** MoMo, Bank Transfer, MobiFone E-Invoice, Flutter (Dart), Git, Maven, Google Colab
 
 ---
 
